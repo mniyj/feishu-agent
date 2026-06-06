@@ -1,0 +1,34 @@
+{
+  "name": "feishu-assistant",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Personal assistant for Feishu that intelligently extracts todos from messages",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "tsx --test \"src/**/*.test.ts\"",
+    "review": "node dist/index.js --review-pending",
+    "confirm": "node dist/index.js --confirm",
+    "dismiss": "node dist/index.js --dismiss"
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "assistant",
+    "todo",
+    "task"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^6.42.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.17",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
